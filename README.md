@@ -10,6 +10,31 @@ para a estrutura semântica e as cores do site da Dra. Jéssica Soares
 criado e nenhum push foi feito. O próximo passo, se o Clayton aprovar, é a
 versão em React no mesmo fluxo da NC.
 
+## Versão 2 — melhorias de conversão (09/12/2026, aprovadas pelo Clayton)
+
+1. **Hero:** o H1 passou a ser o slogan literal dela — "Especialista em
+   devolver mais do que dentes: autoestima e qualidade de vida." O título
+   antigo virou texto de apoio abaixo do eyebrow. Subtítulo, foto e CTAs
+   inalterados.
+2. **Faixa de confiança** logo abaixo do hero: CRO-SP 144552 · Avaliações
+   5 estrelas no Google · 6 casos reais de antes e depois · 95% de
+   pacientes satisfeitos. **Sem nota agregada** ("5,0 no Google" não existe
+   no site dela — só avaliações individuais de 5 estrelas).
+3. **Antes e depois subiu** para logo depois de Tratamentos.
+4. **Como funciona** (seção nova): 3 passos genéricos — Avaliação
+   individualizada, Planejamento personalizado, Tratamento e acompanhamento
+   — com CTA para o WhatsApp. Nenhuma afirmação sobre protocolos,
+   anestesia, duração ou valores.
+5. **Dúvidas frequentes / FAQ** (seção nova): 6 perguntas em acordeão
+   (agendamento, endereço, tratamentos, valores, casos reais, unidade de
+   Diadema). Respostas só com dados verificados ou encaminhamento honesto
+   para a avaliação/WhatsApp.
+6. **Navbar, menu mobile e rodapé** atualizados para a nova ordem, com
+   links para Como funciona e Dúvidas.
+7. **Nada mudou** em cores, tipografia, cards de tratamento (só nome +
+   CTA), depoimentos, casos, bio, WhatsApp, mapa e rodapé. Nada de e-mail,
+   horários, preços, convênios, anos de experiência ou formação inventados.
+
 ## O que é
 
 Página da **JS Clínica Odontológica II** (Av. das Garoupas, 47 - Andar 2 -
@@ -22,52 +47,66 @@ fora do site.
 ## Estrutura (nesta ordem — a ordem semântica DELA, com o NOSSO layout)
 
 1. **Navbar fixa** — branca com blur (o hero é claro); links Início,
-   A especialista, Tratamentos, Depoimentos, Resultados, Dra. Jéssica,
-   Localização; botão "Agendar consulta" (WhatsApp); menu hambúrguer no
-   mobile.
+   A especialista, Tratamentos, Resultados, Como funciona, Depoimentos,
+   Dúvidas, Dra. Jéssica, Localização; botão "Agendar consulta"
+   (WhatsApp); menu hambúrguer no mobile.
 2. **Hero dividido, sem vídeo** — texto à esquerda, foto real dela à direita.
-   H1, tagline e subtítulo literais do site dela; CTAs "Agende sua consulta"
-   (WhatsApp com mensagem pré-preenchida) e "Saiba mais" (âncora); selo
-   "CRO-SP 144552" sobre a foto.
-3. **3 cards de introdução** — Implantodontia, Reabilitação Oral e Prótese
+   H1 é o slogan literal dela ("Especialista em devolver mais do que
+   dentes: autoestima e qualidade de vida."); o título antigo ("Dra.
+   Jéssica Soares — Implantodontista e Clínica Geral no Balneário São
+   Francisco — São Paulo/SP") virou texto de apoio; subtítulo literal;
+   CTAs "Agende sua consulta" (WhatsApp com mensagem pré-preenchida) e
+   "Saiba mais" (âncora); selo "CRO-SP 144552" sobre a foto.
+3. **Faixa de confiança** — faixa fina com 4 itens verificados: CRO-SP
+   144552, Avaliações 5 estrelas no Google, 6 casos reais de antes e
+   depois, 95% de pacientes satisfeitos. Sem nota agregada.
+4. **3 cards de introdução** — Implantodontia, Reabilitação Oral e Prótese
    Dentária, com os textos literais do site dela.
-4. **Especialista** — foto dela ao lado da cadeira, texto literal da seção
+5. **Especialista** — foto dela ao lado da cadeira, texto literal da seção
    "Especialista em Implantodontia e Clínica Geral" e os 4 checks literais
    (Atendimento Humanizado, Tratamentos qualificados, Qualidade de vida,
    Saúde bucal).
-5. **Tratamentos** — os 8 tratamentos dela em carrossel (setas + dots, no
+6. **Tratamentos** — os 8 tratamentos dela em carrossel (setas + dots, no
    modelo do carrossel da NC), **sem filtros** (não há divisão clara entre
    as áreas) e **só com o nome + CTA "Agendar avaliação"** — o site dela
    não traz descrições individuais e nenhuma foi inventada. Cards: Implantes,
    Enxerto Ósseo, Próteses Dentárias, Ortodontia Fixa, Clínico Geral,
    Alinhadores Invisíveis (Invisalign), Facetas em Resina, Tratamento de
    Canal.
-6. **Você merece o melhor atendimento** — texto literal, números "95%
-   Pacientes satisfeitos" e "99% Recomendam os nossos serviços" com a fonte
-   "Fonte: Perfil de Empresa do Google", e as duas fotos do consultório e
-   do retrato dela.
-7. **Depoimentos** — os 5 depoimentos literais do Google em carrossel
-   (Alini Oliveira Franco, Beatriz Albuquerque, Aline Veloso, Patrick Costa
-   De Oliveira, Flávia Aline Gomes Coimbra), cada um com 5 estrelas e
-   "Avaliação no Google".
-8. **Antes e depois** — os 6 casos reais dela, em grade, cada foto já é o
+7. **Antes e depois** — os 6 casos reais dela, em grade, cada foto já é o
    par antes/depois lado a lado (como no site dela). Abaixo, o aviso literal:
    "Imagens de pacientes reais, publicadas com autorização. Os resultados
    podem variar de pessoa para pessoa." Não há comparador arrastável aqui
    porque cada foto do site dela já contém o par antes/depois.
-9. **Dra. Jéssica Soares** — foto dela no consultório, bio literal em dois
-   parágrafos, "CRO: 144552/SP" e as especialidades mencionadas no site
-   (Protesista, Reabilitação Oral, Odontologia Estética, Harmonização
-   Facial, Cirurgia Oral Menor).
-10. **Agendamento** — faixa com botão "Agendar pelo WhatsApp", telefone e
+8. **Como funciona** — seção nova (v2): 3 passos — 01 Avaliação
+   individualizada, 02 Planejamento personalizado, 03 Tratamento e
+   acompanhamento — no modelo dos 3 passos da NC, com CTA "Agende sua
+   consulta" para o WhatsApp.
+9. **Você merece o melhor atendimento** — texto literal, números "95%
+   Pacientes satisfeitos" e "99% Recomendam os nossos serviços" com a fonte
+   "Fonte: Perfil de Empresa do Google", e as duas fotos do consultório e
+   do retrato dela.
+10. **Depoimentos** — os 5 depoimentos literais do Google em carrossel
+    (Alini Oliveira Franco, Beatriz Albuquerque, Aline Veloso, Patrick Costa
+    De Oliveira, Flávia Aline Gomes Coimbra), cada um com 5 estrelas e
+    "Avaliação no Google".
+11. **Dúvidas frequentes (FAQ)** — seção nova (v2): 6 perguntas em
+    acordeão (agendamento, endereço, tratamentos, valores, casos reais e
+    unidade de Diadema); respostas só com dados verificados ou
+    encaminhamento para a avaliação/WhatsApp.
+12. **Dra. Jéssica Soares** — foto dela no consultório, bio literal em dois
+    parágrafos, "CRO: 144552/SP" e as especialidades mencionadas no site
+    (Protesista, Reabilitação Oral, Odontologia Estética, Harmonização
+    Facial, Cirurgia Oral Menor).
+13. **Agendamento** — faixa com botão "Agendar pelo WhatsApp", telefone e
     "Horários: a confirmar com a clínica"; abaixo, formulário curto (Nome,
     Telefone, "Como podemos ajudar?") que abre o WhatsApp com a mensagem
     pré-preenchida da clínica.
-11. **Localização** — endereço, WhatsApp, Instagram, Facebook, "Horários: a
+14. **Localização** — endereço, WhatsApp, Instagram, Facebook, "Horários: a
     confirmar com a clínica", botões "Como chegar" (link curto do Google
     Maps dela) e "Abrir no Google Maps", e o **mapa do Google embutido
     (iframe real do site dela)**.
-12. **Rodapé** — logo, navegação, contato completo, menção à Unidade I -
+15. **Rodapé** — logo, navegação, contato completo, menção à Unidade I -
     Diadema (Av. Fábio Eduardo Ramos Esquivel, 489 - Sala 04 - Centro,
     Diadema - SP, CEP 09920-575, WhatsApp (11) 93013-1332) e a linha literal
     "Dra. Jéssica Soares - Implantodontista e Clínica Geral - CRO:
@@ -123,8 +162,9 @@ fora do site.
   tipografia sem serifa foram mantidos; o hero com vídeo virou hero dividido
   com foto (o site dela não tem vídeo); a paleta dourada virou
   azul-acinzentada; o comparador arrastável de antes/depois virou grade de
-  pares reais; FAQ e "Como funciona" não existem no site dela e não foram
-  incluídos.
+  pares reais. FAQ e "Como funciona" não existem no site dela — foram
+  incluídos na v2 como estrutura do modelo (passos genéricos e respostas só
+  com dados verificados).
 
 ## Ressalvas conhecidas
 
