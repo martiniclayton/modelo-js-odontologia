@@ -12,6 +12,73 @@ para a estrutura semântica e as cores do site da Dra. Jéssica Soares
 criado e nenhum push foi feito. O próximo passo, se o Clayton aprovar, é a
 versão em React no mesmo fluxo da NC.
 
+## Versão 6 — Fontes menores, sub-hero com ênfase no vídeo, descrições nos tratamentos e intro cards no visual da Aura (09/12/2026)
+
+Pedido do Clayton: fontes grandes demais, sub-hero com mais ênfase no vídeo,
+descrições nos cards de tratamento e os 3 cards de introdução refeitos no
+visual da Clínica Aura. Mudanças:
+
+1. **Fontes menores no site todo** — escala tipográfica reduzida mantendo a
+   hierarquia: H1 2,1rem → **1,6rem** (mobile) e 3,1rem → **2,35rem**
+   (desktop, −24%); H2 1,9rem → **1,45rem** e 2,6rem → **1,95rem** (−25%);
+   corpo explicitado em **1rem (16px)**; lead/subtítulo 1,0625rem → 1rem;
+   botões .9375rem → .875rem (padding 15px 28px → 13px 24px); títulos de
+   cards 1,25rem → 1,125rem; stat-num 3rem → 2,25rem; step-num 2,25rem →
+   1,75rem; FAQ, bio-role e trust-strip 1,0625rem → 1rem; rodapé e menu
+   mobile ajustados na mesma proporção. Nenhum texto foi alterado.
+2. **Sub-hero com ênfase no vídeo** — seção `id="implantodontia"` mais
+   alta (min-height 520px mobile / **680px** desktop) para o vídeo dominar;
+   conteúdo ancorado na **parte de baixo** (`align-items:flex-end`,
+   padding inferior 96px mobile / 110px desktop); textos menores —
+   eyebrow 0,75rem, H2 **1,5rem** (antes 2rem/2,75rem), descrição 0,95rem,
+   botão CTA menor (12px 22px); gradiente mais leve no geral (o vídeo
+   aparece mais) e mais escuro só na parte de baixo, onde fica o texto
+   (vertical: 16% no topo → 86% na base; no mobile, 30% → 90%). Vídeo,
+   poster, botão de pausar/retomar, textos e CTAs inalterados.
+3. **Descrições nos cards de tratamento** — grade 4×2 mantida, sem foto e
+   sem carrossel; cada um dos 8 cards ganhou uma linha de descrição entre
+   o nome e o CTA, com altura mínima reservada (`min-height:2.9em`) para
+   manter alturas uniformes. Textos: 1. Implantes — "Devolve função,
+   estética e confiança ao sorriso."; 2. Enxerto Ósseo — "Prepara a base
+   óssea para receber o implante com segurança."; 3. Próteses Dentárias —
+   "Naturalidade, harmonia e conforto para sorrir, falar e se alimentar.";
+   4. Ortodontia Fixa — "Alinha os dentes e corrige a mordida com aparelho
+   fixo."; 5. Clínico Geral — "Cuidados preventivos e tratamentos de rotina
+   para a saúde bucal."; 6. Alinhadores Invisíveis (Invisalign) —
+   "Alinhamento discreto e removível, sem aparelho fixo."; 7. Facetas em
+   Resina — "Corrige a forma e a cor dos dentes com naturalidade.";
+   8. Tratamento de Canal — "Trata o interior do dente para aliviar a dor
+   e preservá-lo."
+4. **⚠️ DESCRIÇÕES A VALIDAR COM A CLÍNICA:** os itens 1 e 3 são
+   paráfrases de textos do próprio site dela (card de Implantodontia e
+   card de Prótese Dentária); os itens 2, 4, 5, 6, 7 e 8 são **textos de
+   apoio redigidos para o modelo** e estão **A VALIDAR COM A CLÍNICA**
+   antes de apresentar como definitivos — o site dela não traz descrições
+   desses tratamentos.
+5. **Intro cards refeitos no visual da Aura** (medidas reais da Aura
+   medidas em 09/12/2026 no site https://clinica-aura-git.netlify.app,
+   desktop 1920px: card ~365×456px, proporção 4:5, radius ~20px, sem
+   sombra, gap 20px, 3 colunas; gradiente transparente até ~55%,
+   escurecendo de 60–65% e bem escuro nos últimos ~25%; título branco
+   ~22–24px peso 500–600; descrição ~14–15px branca 85–90%; botão pílula
+   branco ~44–48px de altura). Aplicado: proporção **4:5**, border-radius
+   **20px**, **sem sombra e sem efeito de hover**, gap 20px, 3 colunas;
+   gradiente com a mesma forma da Aura mas no tom slate da paleta da JS
+   (`rgba(28,40,48,.96)` na base → transparente a 58%); título branco
+   1,375rem (22px) peso 600; descrição .9375rem (15px) branca a 88% de
+   opacidade, line-height 1,55; bloco de texto no terço inferior (padding
+   28px lateral, 24px inferior); CTA trocado de link de texto por **botão
+   pílula branco** com texto escuro "Agende sua consulta →" (padding 12px
+   20px, ~44px de altura, fonte .875rem). Mesmas 3 fotos enviadas pelo
+   Clayton e mesmos textos literais.
+6. **Decisão registrada — sem pílula de categoria:** a Aura usa a pílula
+   no topo (FACIAL/CORPORAL) porque tem filtro por categoria; aqui não há
+   categorias para rotular, então a pílula não foi incluída.
+7. **Nada mais mudou.** Verificações: parser HTML sem erros, 0
+   placeholders restantes, R$ 0, lilac/purple/gold/dourado 0, "5,0 no
+   Google" 0, links wa.me todos da JS, 8 descrições de tratamento com os
+   textos exatos, 3 botões pílula branca nos intro cards.
+
 ## Versão 5 — Sub-hero com vídeo de Implantodontia (09/12/2026)
 
 Pedido do Clayton: como a Dra. Jéssica é implantodontista, dar mais foco a

@@ -16,11 +16,11 @@
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:"Inter",system-ui,sans-serif;color:var(--text);background:var(--white);line-height:1.65;-webkit-font-smoothing:antialiased}
+body{font-family:"Inter",system-ui,sans-serif;font-size:1rem;color:var(--text);background:var(--white);line-height:1.65;-webkit-font-smoothing:antialiased}
 h1,h2,h3{font-family:"Inter Tight","Inter",sans-serif;font-weight:600;letter-spacing:-0.02em;line-height:1.12;color:var(--ink)}
-h1{font-size:2.1rem}
-h2{font-size:1.9rem}
-@media(min-width:1024px){h1{font-size:3.1rem}h2{font-size:2.6rem}}
+h1{font-size:1.6rem}
+h2{font-size:1.45rem}
+@media(min-width:1024px){h1{font-size:2.35rem}h2{font-size:1.95rem}}
 img{display:block;max-width:100%}
 a{color:inherit}
 .container{max-width:1400px;margin:0 auto;padding:0 24px}
@@ -28,11 +28,11 @@ a{color:inherit}
 section{padding:64px 0}
 @media(min-width:1024px){section{padding:96px 0}}
 .eyebrow{font-size:.6875rem;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-deep);font-weight:600;margin-bottom:20px}
-.lead{color:var(--muted);font-size:1.0625rem;max-width:640px}
+.lead{color:var(--muted);font-size:1rem;max-width:640px}
 .section-head{max-width:720px;margin-bottom:56px}
 .section-head.center{margin-left:auto;margin-right:auto;text-align:center}
 .section-head.center .lead{margin-left:auto;margin-right:auto}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 28px;border-radius:8px;font-size:.9375rem;font-weight:600;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s;font-family:"Inter",sans-serif}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 24px;border-radius:8px;font-size:.875rem;font-weight:600;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s;font-family:"Inter",sans-serif}
 .btn-dark{background:var(--ink);color:#fff}
 .btn-dark:hover{background:var(--blue-deep)}
 .btn-outline{background:transparent;color:var(--ink);border-color:var(--border)}
@@ -49,7 +49,7 @@ section{padding:64px 0}
 .navbar.scrolled{border-bottom-color:var(--border);box-shadow:0 1px 0 rgba(0,0,0,.02)}
 .navbar .nav-inner{max-width:1400px;margin:0 auto;padding:0 24px;height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
 @media(min-width:1024px){.navbar .nav-inner{padding:0 48px}}
-.logo{font-family:"Inter Tight",sans-serif;font-weight:700;font-size:1.25rem;letter-spacing:-0.02em;color:var(--ink);text-decoration:none}
+.logo{font-family:"Inter Tight",sans-serif;font-weight:700;font-size:1.125rem;letter-spacing:-0.02em;color:var(--ink);text-decoration:none}
 .logo span{color:var(--blue-deep)}
 .nav-links{display:none;gap:28px;list-style:none}
 .nav-links a{color:var(--muted);text-decoration:none;font-size:.9rem;font-weight:500;transition:color .2s}
@@ -62,7 +62,7 @@ section{padding:64px 0}
 @media(min-width:1280px){.burger{display:none}}
 .mobile-menu{display:none;background:var(--white);border-bottom:1px solid var(--border);padding:8px 24px 24px}
 .mobile-menu.open{display:block}
-.mobile-menu a{display:block;padding:13px 0;font-size:1rem;font-weight:500;color:var(--text);text-decoration:none;border-bottom:1px solid var(--blue-wash)}
+.mobile-menu a{display:block;padding:13px 0;font-size:.9375rem;font-weight:500;color:var(--text);text-decoration:none;border-bottom:1px solid var(--blue-wash)}
 .mobile-menu .btn{margin-top:20px;width:100%}
 
 /* ---------- Hero (dividido, sem vídeo) ---------- */
@@ -70,16 +70,16 @@ section{padding:64px 0}
 @media(min-width:1024px){.hero{padding:168px 0 136px}}
 .hero-grid{display:grid;gap:56px;align-items:center}
 @media(min-width:1024px){.hero-grid{grid-template-columns:1.05fr .95fr;gap:80px}}
-.hero-copy .hero-sub{font-family:"Inter Tight",sans-serif;font-size:1.125rem;font-weight:600;line-height:1.4;color:var(--ink);margin:24px 0 20px;max-width:560px}
-@media(min-width:1024px){.hero-copy .hero-sub{font-size:1.25rem}}
-.hero-copy .subtitle{color:var(--muted);font-size:1.0625rem;max-width:560px;margin-bottom:40px}
+.hero-copy .hero-sub{font-family:"Inter Tight",sans-serif;font-size:.95rem;font-weight:600;line-height:1.4;color:var(--ink);margin:24px 0 20px;max-width:560px}
+@media(min-width:1024px){.hero-copy .hero-sub{font-size:1.0625rem}}
+.hero-copy .subtitle{color:var(--muted);font-size:1rem;max-width:560px;margin-bottom:40px}
 .hero-ctas{display:flex;flex-wrap:wrap;align-items:center;gap:28px}
 .hero-cro{margin-top:40px;padding-top:24px;border-top:1px solid var(--border);font-size:.875rem;color:var(--muted)}
 .hero-cro strong{color:var(--ink);font-weight:600}
 .hero-photo{position:relative}
 .hero-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;border-radius:2px}
 @media(min-width:1024px){.hero-photo img{aspect-ratio:4/4.6}}
-.hero-seal{position:absolute;left:24px;bottom:-22px;background:var(--ink);color:#fff;padding:16px 24px;border-radius:2px;font-family:"Inter Tight",sans-serif;font-weight:600;font-size:1.0625rem;letter-spacing:-0.01em}
+.hero-seal{position:absolute;left:24px;bottom:-22px;background:var(--ink);color:#fff;padding:16px 24px;border-radius:2px;font-family:"Inter Tight",sans-serif;font-weight:600;font-size:.9375rem;letter-spacing:-0.01em}
 .hero-seal small{display:block;font-family:"Inter",sans-serif;font-size:.75rem;font-weight:400;color:rgba(255,255,255,.7);letter-spacing:.08em;text-transform:uppercase}
 
 /* ---------- Cards de introdução ---------- */
@@ -87,16 +87,15 @@ section{padding:64px 0}
 @media(min-width:1024px){.intro{padding-bottom:96px}}
 .intro-grid{display:grid;gap:20px}
 @media(min-width:900px){.intro-grid{grid-template-columns:repeat(3,1fr)}}
-.intro-card{position:relative;aspect-ratio:4/5;border-radius:2px;overflow:hidden;transition:box-shadow .2s}
-.intro-card:hover{box-shadow:0 16px 48px rgba(28,40,48,.22)}
+.intro-card{position:relative;aspect-ratio:4/5;border-radius:20px;overflow:hidden}
 .intro-photo{position:absolute;inset:0}
 .intro-photo img{width:100%;height:100%;object-fit:cover;object-position:center}
-.intro-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(28,40,48,.94) 0%,rgba(28,40,48,.62) 42%,rgba(28,40,48,.12) 68%,rgba(28,40,48,0) 88%)}
-.intro-body{position:absolute;left:0;right:0;bottom:0;padding:28px;z-index:1}
-.intro-body h3{color:#fff;font-size:1.375rem;margin-bottom:10px}
-.intro-body p{color:rgba(255,255,255,.9);font-size:.96875rem;margin-bottom:16px}
-.intro-cta{display:inline-flex;align-items:center;gap:6px;color:#fff;font-weight:600;font-size:.9375rem;text-decoration:none}
-.intro-cta:hover{text-decoration:underline;text-underline-offset:4px}
+.intro-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(28,40,48,.96) 0%,rgba(28,40,48,.9) 20%,rgba(28,40,48,.55) 34%,rgba(28,40,48,.15) 46%,rgba(28,40,48,0) 58%)}
+.intro-body{position:absolute;left:0;right:0;bottom:0;padding:28px 28px 24px;z-index:1;display:flex;flex-direction:column;align-items:flex-start}
+.intro-body h3{color:#fff;font-size:1.375rem;font-weight:600;margin-bottom:10px}
+.intro-body p{color:rgba(255,255,255,.88);font-size:.9375rem;line-height:1.55;margin-bottom:18px}
+.intro-cta{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--ink);font-weight:600;font-size:.875rem;text-decoration:none;padding:12px 20px;border-radius:999px}
+.intro-cta:hover{background:var(--blue-wash)}
 
 /* ---------- Especialista ---------- */
 .about-grid{display:grid;gap:56px;align-items:center}
@@ -136,8 +135,8 @@ section{padding:64px 0}
 .treat-card:hover{border-color:var(--blue-soft);box-shadow:0 12px 40px rgba(28,40,48,.06)}
 .treat-body{flex:1;display:flex;flex-direction:column;padding:32px 28px}
 .treat-body .num{font-size:.6875rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:600}
-.treat-body h3{font-size:1.25rem;margin:20px 0 8px}
-.treat-body p{color:var(--muted);font-size:.9375rem;flex:1}
+.treat-body h3{font-size:1.125rem;margin:20px 0 8px}
+.treat-body p{color:var(--muted);font-size:.875rem;line-height:1.6;flex:1;min-height:2.9em}
 .treat-cta{margin-top:24px;align-self:flex-start;font-size:.6875rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--blue-soft);padding-bottom:4px;transition:color .2s}
 .treat-cta:hover{color:var(--blue-deep)}
 
@@ -147,7 +146,7 @@ section{padding:64px 0}
 .worth-copy h2{margin-bottom:24px}
 .worth-copy p{color:var(--muted);margin-bottom:16px}
 .stats{display:flex;gap:56px;margin:36px 0 8px}
-.stat-num{font-family:"Inter Tight",sans-serif;font-size:3rem;font-weight:700;letter-spacing:-0.02em;color:var(--ink);line-height:1}
+.stat-num{font-family:"Inter Tight",sans-serif;font-size:2.25rem;font-weight:700;letter-spacing:-0.02em;color:var(--ink);line-height:1}
 .stat-label{margin-top:8px;font-size:.875rem;color:var(--muted)}
 .stats-source{font-size:.8125rem;color:var(--muted);margin-bottom:32px}
 .worth-photos{display:grid;grid-template-columns:1fr 1fr;gap:20px}
@@ -187,7 +186,7 @@ section{padding:64px 0}
 @media(min-width:1024px){.bio-grid{grid-template-columns:1fr 1fr;gap:80px}}
 .bio-photo img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:2px}
 .bio-copy h2{margin-bottom:8px}
-.bio-role{font-size:1.0625rem;color:var(--blue-deep);font-weight:600;margin-bottom:20px}
+.bio-role{font-size:1rem;color:var(--blue-deep);font-weight:600;margin-bottom:20px}
 .cro-chip{display:inline-block;font-size:.8125rem;font-weight:600;letter-spacing:.04em;color:var(--ink);background:var(--white);border:1px solid var(--border);border-radius:999px;padding:8px 16px;margin-bottom:28px}
 .bio-copy p{color:var(--muted);margin-bottom:16px}
 .spec-chips{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 36px}
@@ -219,26 +218,26 @@ footer{background:var(--ink);color:rgba(255,255,255,.75);padding:72px 0 40px}
 .footer-grid{display:grid;gap:48px}
 @media(min-width:900px){.footer-grid{grid-template-columns:1.4fr 1fr 1.2fr}}
 footer .logo{color:#fff;font-size:1.375rem}
-footer p{font-size:.9375rem;margin-top:16px;max-width:340px}
-footer h4{color:#fff;font-family:"Inter Tight",sans-serif;font-weight:600;font-size:1rem;margin-bottom:18px}
+footer p{font-size:.875rem;margin-top:16px;max-width:340px}
+footer h4{color:#fff;font-family:"Inter Tight",sans-serif;font-weight:600;font-size:.9375rem;margin-bottom:18px}
 footer ul{list-style:none}
 footer ul li{margin-bottom:10px}
-footer a{color:rgba(255,255,255,.75);text-decoration:none;font-size:.9375rem}
+footer a{color:rgba(255,255,255,.75);text-decoration:none;font-size:.875rem}
 footer a:hover{color:#fff}
 .footer-bottom{margin-top:64px;padding-top:28px;border-top:1px solid rgba(255,255,255,.14);font-size:.875rem;color:rgba(255,255,255,.5);display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
 
 /* ---------- Sub-hero: vídeo Implantodontia ---------- */
-.subhero{position:relative;overflow:hidden;display:flex;align-items:center;min-height:480px;padding:72px 0}
-@media(min-width:1024px){.subhero{min-height:600px;padding:96px 0}}
+.subhero{position:relative;overflow:hidden;display:flex;align-items:flex-end;min-height:520px;padding:72px 0 96px}
+@media(min-width:1024px){.subhero{min-height:680px;padding:96px 0 110px}}
 .subhero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.subhero-overlay{position:absolute;inset:0;background:linear-gradient(90deg,rgba(28,40,48,.86) 0%,rgba(28,40,48,.7) 52%,rgba(28,40,48,.36) 100%)}
-@media(max-width:1023px){.subhero-overlay{background:linear-gradient(180deg,rgba(28,40,48,.55) 0%,rgba(28,40,48,.8) 62%,rgba(28,40,48,.88) 100%)}}
+.subhero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(28,40,48,.16) 0%,rgba(28,40,48,.26) 42%,rgba(28,40,48,.68) 74%,rgba(28,40,48,.86) 100%)}
+@media(max-width:1023px){.subhero-overlay{background:linear-gradient(180deg,rgba(28,40,48,.3) 0%,rgba(28,40,48,.45) 45%,rgba(28,40,48,.78) 75%,rgba(28,40,48,.9) 100%)}}
 .subhero .container{position:relative;z-index:2}
 .subhero-copy{max-width:640px}
-.subhero .eyebrow{color:var(--blue-light)}
-.subhero h2{color:#fff;font-size:2rem}
-@media(min-width:1024px){.subhero h2{font-size:2.75rem}}
-.subhero p.lead{color:rgba(255,255,255,.88);margin:20px 0 36px}
+.subhero .eyebrow{color:var(--blue-light);font-size:.75rem}
+.subhero h2{color:#fff;font-size:1.5rem}
+.subhero p.lead{color:rgba(255,255,255,.88);font-size:.95rem;margin:16px 0 28px}
+.subhero .btn{padding:12px 22px;font-size:.875rem}
 .subhero-ctas{display:flex;flex-wrap:wrap;align-items:center;gap:28px}
 .btn-light{background:#fff;color:var(--ink)}
 .btn-light:hover{background:var(--blue-wash)}
@@ -251,7 +250,7 @@ footer a:hover{color:#fff}
 .trust-strip{background:var(--blue-wash);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:28px 0}
 .trust-list{list-style:none;display:grid;gap:20px;text-align:center}
 @media(min-width:900px){.trust-list{grid-template-columns:repeat(4,1fr);gap:32px;text-align:left}}
-.trust-list li strong{display:block;font-family:"Inter Tight",sans-serif;font-size:1.0625rem;font-weight:600;color:var(--ink)}
+.trust-list li strong{display:block;font-family:"Inter Tight",sans-serif;font-size:1rem;font-weight:600;color:var(--ink)}
 .trust-list li span{display:block;font-size:.8125rem;color:var(--muted);margin-top:2px}
 
 /* ---------- Como funciona ---------- */
@@ -259,16 +258,16 @@ footer a:hover{color:#fff}
 .steps-grid{display:grid;gap:20px}
 @media(min-width:900px){.steps-grid{grid-template-columns:repeat(3,1fr)}}
 .step{border-top:2px solid var(--blue-soft);padding:28px 4px 0}
-.step-num{font-family:"Inter Tight",sans-serif;font-size:2.25rem;font-weight:700;color:var(--blue);letter-spacing:-0.02em;line-height:1}
-.step h3{font-size:1.25rem;margin:16px 0 10px}
-.step p{color:var(--muted);font-size:.9375rem}
+.step-num{font-family:"Inter Tight",sans-serif;font-size:1.75rem;font-weight:700;color:var(--blue);letter-spacing:-0.02em;line-height:1}
+.step h3{font-size:1.125rem;margin:16px 0 10px}
+.step p{color:var(--muted);font-size:.875rem}
 .steps-cta{margin-top:48px;text-align:center}
 
 /* ---------- Dúvidas frequentes ---------- */
 .faq-list{max-width:860px;margin:0 auto}
 .faq-item{background:var(--white);border:1px solid var(--border);border-radius:2px;margin-bottom:12px;overflow:hidden}
-.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;background:none;border:0;cursor:pointer;padding:22px 24px;font-family:"Inter Tight",sans-serif;font-size:1.0625rem;font-weight:600;color:var(--ink);text-align:left}
-.faq-icon{font-size:1.375rem;font-weight:400;color:var(--blue-deep);transition:transform .3s;flex-shrink:0;line-height:1}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;background:none;border:0;cursor:pointer;padding:22px 24px;font-family:"Inter Tight",sans-serif;font-size:1rem;font-weight:600;color:var(--ink);text-align:left}
+.faq-icon{font-size:1.25rem;font-weight:400;color:var(--blue-deep);transition:transform .3s;flex-shrink:0;line-height:1}
 .faq-item.open .faq-icon{transform:rotate(45deg)}
 .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
 .faq-a p{padding:0 24px 22px;color:var(--muted);font-size:.9375rem}
@@ -429,6 +428,7 @@ footer a:hover{color:#fff}
           <div class="treat-body">
             <span class="num">01</span>
             <h3>Implantes</h3>
+            <p>Devolve função, estética e confiança ao sorriso.</p>
             <a class="treat-cta" href="https://wa.me/5511956021384?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20consulta%20na%20Unidade%20II%20-%20Balne%C3%A1rio%20S%C3%A3o%20Francisco" target="_blank" rel="noopener">Agende sua consulta</a>
           </div>
         </article>
@@ -437,6 +437,7 @@ footer a:hover{color:#fff}
           <div class="treat-body">
             <span class="num">02</span>
             <h3>Enxerto Ósseo</h3>
+            <p>Prepara a base óssea para receber o implante com segurança.</p>
             <a class="treat-cta" href="https://wa.me/5511956021384?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20consulta%20na%20Unidade%20II%20-%20Balne%C3%A1rio%20S%C3%A3o%20Francisco" target="_blank" rel="noopener">Agende sua consulta</a>
           </div>
         </article>
@@ -445,6 +446,7 @@ footer a:hover{color:#fff}
           <div class="treat-body">
             <span class="num">03</span>
             <h3>Próteses Dentárias</h3>
+            <p>Naturalidade, harmonia e conforto para sorrir, falar e se alimentar.</p>
             <a class="treat-cta" href="https://wa.me/5511956021384?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20consulta%20na%20Unidade%20II%20-%20Balne%C3%A1rio%20S%C3%A3o%20Francisco" target="_blank" rel="noopener">Agende sua consulta</a>
           </div>
         </article>
@@ -453,6 +455,7 @@ footer a:hover{color:#fff}
           <div class="treat-body">
             <span class="num">04</span>
             <h3>Ortodontia Fixa</h3>
+            <p>Alinha os dentes e corrige a mordida com aparelho fixo.</p>
             <a class="treat-cta" href="https://wa.me/5511956021384?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20consulta%20na%20Unidade%20II%20-%20Balne%C3%A1rio%20S%C3%A3o%20Francisco" target="_blank" rel="noopener">Agende sua consulta</a>
           </div>
         </article>
@@ -461,6 +464,7 @@ footer a:hover{color:#fff}
           <div class="treat-body">
             <span class="num">05</span>
             <h3>Clínico Geral</h3>
+            <p>Cuidados preventivos e tratamentos de rotina para a saúde bucal.</p>
             <a class="treat-cta" href="https://wa.me/5511956021384?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20consulta%20na%20Unidade%20II%20-%20Balne%C3%A1rio%20S%C3%A3o%20Francisco" target="_blank" rel="noopener">Agende sua consulta</a>
           </div>
         </article>
@@ -469,6 +473,7 @@ footer a:hover{color:#fff}
           <div class="treat-body">
             <span class="num">06</span>
             <h3>Alinhadores Invisíveis (Invisalign)</h3>
+            <p>Alinhamento discreto e removível, sem aparelho fixo.</p>
             <a class="treat-cta" href="https://wa.me/5511956021384?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20consulta%20na%20Unidade%20II%20-%20Balne%C3%A1rio%20S%C3%A3o%20Francisco" target="_blank" rel="noopener">Agende sua consulta</a>
           </div>
         </article>
@@ -477,6 +482,7 @@ footer a:hover{color:#fff}
           <div class="treat-body">
             <span class="num">07</span>
             <h3>Facetas em Resina</h3>
+            <p>Corrige a forma e a cor dos dentes com naturalidade.</p>
             <a class="treat-cta" href="https://wa.me/5511956021384?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20consulta%20na%20Unidade%20II%20-%20Balne%C3%A1rio%20S%C3%A3o%20Francisco" target="_blank" rel="noopener">Agende sua consulta</a>
           </div>
         </article>
@@ -485,6 +491,7 @@ footer a:hover{color:#fff}
           <div class="treat-body">
             <span class="num">08</span>
             <h3>Tratamento de Canal</h3>
+            <p>Trata o interior do dente para aliviar a dor e preservá-lo.</p>
             <a class="treat-cta" href="https://wa.me/5511956021384?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20consulta%20na%20Unidade%20II%20-%20Balne%C3%A1rio%20S%C3%A3o%20Francisco" target="_blank" rel="noopener">Agende sua consulta</a>
           </div>
         </article>
