@@ -12,6 +12,30 @@ para a estrutura semântica e as cores do site da Dra. Jéssica Soares
 criado e nenhum push foi feito. O próximo passo, se o Clayton aprovar, é a
 versão em React no mesmo fluxo da NC.
 
+## Versão 7.1 — Correção de 2 defeitos visuais (09/12/2026)
+
+Conferência visual da v7 aprovou o hero e o resto do site, mas encontrou 2 defeitos, corrigidos aqui. Nada mais mudou.
+
+1. **Depoimentos: nome invisível (causa encontrada e corrigida)** — a regra
+   genérica do rodapé do site, `footer{background:var(--ink);padding:72px 0 40px}`,
+   era um seletor de elemento e atingia também o `<footer>` dentro de cada
+   card de depoimento: o rodapé do card virava um grande retângulo escuro,
+   o nome (`color:var(--ink)`, escuro) sumia sobre o fundo escuro e o
+   "Avaliação no Google" (`color:var(--muted)`) ficava com contraste
+   baixíssimo. Correção: todas as regras do rodapé do site passaram a usar
+   a classe `.site-footer` (9 ocorrências) e o `<footer>` do rodapé ganhou
+   `class="site-footer"`; os rodapés dos cards agora são regidos só por
+   `.testi-card footer` (flex, sem fundo escuro): círculo com as iniciais
+   totalmente visível dentro do card, nome legível em `--ink` e "Avaliação
+   no Google" em `--muted`, ambos sobre o fundo branco do card. Os 5
+   depoimentos e seus textos literais não foram alterados.
+2. **Monograma "JS" do hero com contraste baixo** — o "JS" branco ficava
+   sobre o armário branco/claro do consultório. Correção: ganhou fundo
+   escuro semi-transparente em pílula (`rgba(28,40,48,.55)` + blur, mesmo
+   padrão dos selos de antes/depois), mantendo posição e tamanho. O selo
+   "Agenda aberta" não foi tocado. A marca d'água "Sorriso" cortada na
+   borda da primeira dobra é intencional (fiel ao template) e não foi tocada.
+
 ## Versão 7 — Hero na estrutura Mara Vesper (Base44), demais seções adaptadas (09/12/2026)
 
 Pedido do Clayton: transformar o modelo na estrutura do hero do template
