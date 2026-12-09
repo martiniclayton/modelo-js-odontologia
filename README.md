@@ -10,6 +10,55 @@ para a estrutura semântica e as cores do site da Dra. Jéssica Soares
 criado e nenhum push foi feito. O próximo passo, se o Clayton aprovar, é a
 versão em React no mesmo fluxo da NC.
 
+## Versão 3 — correções pós-revisão do Clayton (09/12/2026)
+
+1. **Nav corrigida:** a navbar tinha 9 links e estourava entre 1024 e
+   ~1400px. Agora são **6 links** (Início, Tratamentos, Resultados, Como
+   funciona, Depoimentos, Localização) e o breakpoint do menu desktop subiu
+   para **1280px** (abaixo disso aparece o burger com o menu mobile, com os
+   mesmos 6 links + CTA; ao clicar num link o menu fecha). Cálculo: a
+   1280px o conteúdo disponível é 1184px e o conjunto
+   logo (~140px) + links (~446px) + gaps (5×28px) + CTA (~164px) + gaps
+   internos (~48px) soma ~938px — folga de ~246px. As seções A especialista,
+   Dúvidas e Dra. Jéssica continuam na página (e no rodapé), só saíram do
+   nav.
+2. **3 cards de introdução com foto** (estavam secos): cada card agora tem
+   uma foto real no topo, proporção uniforme **4/3** (`object-fit: cover`).
+   Mapeamento — Implantodontia → `cadeira` (Dra. sentada ao lado da
+   cadeira); Reabilitação Oral → `consultorio` (Dra. em pé no consultório);
+   Prótese Dentária → `retrato` (Dra. sorrindo com o tablet mostrando um
+   sorriso; `object-position: center 18%` para manter o rosto no recorte
+   4/3, pois a foto original é vertical). Títulos e textos literais
+   inalterados. Os cards de introdução não tinham CTA na v2 — nenhum foi
+   adicionado.
+3. **Tratamentos em grade, sem foto e sem carrossel:** todas as fotos dos
+   8 cards foram removidas; o card agora é só número + nome + CTA "Agende
+   sua consulta" (WhatsApp). Grade fixa: **4 colunas no desktop, 2 no
+   tablet, 1 no mobile**. Setas, dots e o carrossel de tratamentos foram
+   removidos (o JS de carrossel é genérico e continua servindo só os
+   Depoimentos). Cards continuam só com o nome — sem descrições inventadas.
+4. **Antes e depois no modelo NC, com fotos padronizadas:** as 6 fotos
+   tinham proporções diferentes (quadradas e verticais) e a grade ficava
+   desigual. Agora todos os painéis têm o mesmo **aspect-ratio 1/1**
+   (`object-fit: cover`, centro) — a proporção que menos corta: as 4 fotos
+   quadradas não perdem nada e as 2 verticais (casos 3 e 4) perdem só o
+   topo/base, mantendo os rostos inteiros (conferido visualmente). Rótulos
+   "Antes" e "Depois" sobrepostos nas metades esquerda/direita e o selo
+   "Caso N" sobreposto embaixo, como no modelo NC. Aviso literal mantido e
+   CTA "Agendar avaliação" (WhatsApp) abaixo da grade. Não há comparador
+   arrastável porque cada foto do site dela já é o par antes/depois lado a
+   lado numa só imagem.
+5. **Agendamento com um único CTA:** o formulário (Nome/Telefone/mensagem)
+   foi removido por inteiro — HTML, CSS e JS — junto com o segundo caminho
+   para o WhatsApp. Ficou só o botão **"Agende sua consulta"** (wa.me com a
+   mensagem pré-preenchida). Telefone e "Horários: a confirmar com a
+   clínica" mantidos.
+6. **Nada mudou** em hero (slogan como H1), faixa de confiança,
+   Especialista, Como funciona, Você merece, Depoimentos, FAQ, bio,
+   Localização, rodapé, cores, tipografia e textos literais. O arquivo
+   ficou menor: **1.187.066 bytes** (v2: 1.618.874) porque as 8 fotos
+   repetidas dos cards de tratamento saíram do HTML.
+
 ## Versão 2 — melhorias de conversão (09/12/2026, aprovadas pelo Clayton)
 
 1. **Hero:** o H1 passou a ser o slogan literal dela — "Especialista em
@@ -46,10 +95,11 @@ fora do site.
 
 ## Estrutura (nesta ordem — a ordem semântica DELA, com o NOSSO layout)
 
-1. **Navbar fixa** — branca com blur (o hero é claro); links Início,
-   A especialista, Tratamentos, Resultados, Como funciona, Depoimentos,
-   Dúvidas, Dra. Jéssica, Localização; botão "Agendar consulta"
-   (WhatsApp); menu hambúrguer no mobile.
+1. **Navbar fixa** — branca com blur (o hero é claro); **6 links**
+   (Início, Tratamentos, Resultados, Como funciona, Depoimentos,
+   Localização) com menu desktop a partir de 1280px; botão "Agendar
+   consulta" (WhatsApp); menu hambúrguer abaixo de 1280px com os mesmos
+   links + CTA.
 2. **Hero dividido, sem vídeo** — texto à esquerda, foto real dela à direita.
    H1 é o slogan literal dela ("Especialista em devolver mais do que
    dentes: autoestima e qualidade de vida."); o título antigo ("Dra.
@@ -61,23 +111,27 @@ fora do site.
    144552, Avaliações 5 estrelas no Google, 6 casos reais de antes e
    depois, 95% de pacientes satisfeitos. Sem nota agregada.
 4. **3 cards de introdução** — Implantodontia, Reabilitação Oral e Prótese
-   Dentária, com os textos literais do site dela.
+   Dentária, com os textos literais do site dela e uma foto real no topo de
+   cada card (4/3): cadeira, consultório e retrato, respectivamente.
 5. **Especialista** — foto dela ao lado da cadeira, texto literal da seção
    "Especialista em Implantodontia e Clínica Geral" e os 4 checks literais
    (Atendimento Humanizado, Tratamentos qualificados, Qualidade de vida,
    Saúde bucal).
-6. **Tratamentos** — os 8 tratamentos dela em carrossel (setas + dots, no
-   modelo do carrossel da NC), **sem filtros** (não há divisão clara entre
-   as áreas) e **só com o nome + CTA "Agendar avaliação"** — o site dela
-   não traz descrições individuais e nenhuma foi inventada. Cards: Implantes,
+6. **Tratamentos** — os 8 tratamentos dela em **grade fixa (4 colunas no
+   desktop, 2 no tablet, 1 no mobile), sem foto e sem carrossel** (v3),
+   **só com o nome + CTA "Agende sua consulta"** — o site dela não traz
+   descrições individuais e nenhuma foi inventada. Cards: Implantes,
    Enxerto Ósseo, Próteses Dentárias, Ortodontia Fixa, Clínico Geral,
    Alinhadores Invisíveis (Invisalign), Facetas em Resina, Tratamento de
    Canal.
-7. **Antes e depois** — os 6 casos reais dela, em grade, cada foto já é o
-   par antes/depois lado a lado (como no site dela). Abaixo, o aviso literal:
-   "Imagens de pacientes reais, publicadas com autorização. Os resultados
-   podem variar de pessoa para pessoa." Não há comparador arrastável aqui
-   porque cada foto do site dela já contém o par antes/depois.
+7. **Antes e depois** — os 6 casos reais dela em grade de 3 colunas, cada
+   foto já é o par antes/depois lado a lado (como no site dela), todos os
+   painéis com o **mesmo aspect-ratio 1/1** e rótulos "Antes"/"Depois" e o
+   selo "Caso N" sobrepostos à foto (v3, linguagem do modelo NC). Abaixo, o
+   aviso literal: "Imagens de pacientes reais, publicadas com autorização.
+   Os resultados podem variar de pessoa para pessoa." e o CTA "Agendar
+   avaliação". Não há comparador arrastável aqui porque cada foto do site
+   dela já contém o par antes/depois.
 8. **Como funciona** — seção nova (v2): 3 passos — 01 Avaliação
    individualizada, 02 Planejamento personalizado, 03 Tratamento e
    acompanhamento — no modelo dos 3 passos da NC, com CTA "Agende sua
@@ -98,10 +152,10 @@ fora do site.
     parágrafos, "CRO: 144552/SP" e as especialidades mencionadas no site
     (Protesista, Reabilitação Oral, Odontologia Estética, Harmonização
     Facial, Cirurgia Oral Menor).
-13. **Agendamento** — faixa com botão "Agendar pelo WhatsApp", telefone e
-    "Horários: a confirmar com a clínica"; abaixo, formulário curto (Nome,
-    Telefone, "Como podemos ajudar?") que abre o WhatsApp com a mensagem
-    pré-preenchida da clínica.
+13. **Agendamento** — faixa com um único botão "Agende sua consulta"
+    (WhatsApp com a mensagem pré-preenchida), telefone e "Horários: a
+    confirmar com a clínica". O formulário foi removido na v3 (CTA
+    redundante).
 14. **Localização** — endereço, WhatsApp, Instagram, Facebook, "Horários: a
     confirmar com a clínica", botões "Como chegar" (link curto do Google
     Maps dela) e "Abrir no Google Maps", e o **mapa do Google embutido
@@ -121,7 +175,7 @@ fora do site.
 - **Endereço, WhatsApp, Instagram, Facebook e mapa:** do site dela.
   WhatsApp: (11) 95602-1384 →
   `wa.me/5511956021384?text=Olá!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20consulta%20na%20Unidade%20II%20-%20Balneário%20São%20Francisco`
-  (mensagem pré-preenchida literal dela; todos os 18 links `wa.me` do
+  (mensagem pré-preenchida literal dela; todos os 19 links `wa.me` do
   arquivo usam esse número e essa mensagem).
 - **Números 95% / 99%:** do site dela, com a fonte citada ("Perfil de
   Empresa do Google").
@@ -129,10 +183,12 @@ fora do site.
   embutidas em base64 — JPEG qualidade 82, máx. 1600px):
   - `hero` — Dra. Jéssica em pé no consultório (hero).
   - `cadeira` — Dra. Jéssica sentada ao lado da cadeira (Especialista e
-    cards 02 e 08).
-  - `consultorio` — consultório (Você merece e cards 01 e 06).
-  - `retrato` — retrato da Dra. Jéssica (Você merece e card 04).
-  - `bio` — Dra. Jéssica no consultório (bio e card 05).
+    card de introdução Implantodontia).
+  - `consultorio` — consultório (Você merece e card de introdução
+    Reabilitação Oral).
+  - `retrato` — retrato da Dra. Jéssica (Você merece e card de introdução
+    Prótese Dentária).
+  - `bio` — Dra. Jéssica no consultório (bio).
   - `caso1`–`caso6` — os 6 casos reais de antes/depois (grade de
     resultados). A foto do caso 1 traz a marca "1/2" do post original no
     Instagram; foi mantida sem alteração por ser a foto real do caso.
@@ -156,23 +212,25 @@ fora do site.
 - Layout do modelo NC: container máx. 1400px, seções com padding 64px
   (mobile) / 96px (desktop), raio quase reto (2px), botões 8px, animação de
   entrada (fade + subida suave, 0,9s), seta que desliza 4px no hover,
-  carrosséis com setas no desktop e dots.
-- O que veio do modelo NC e o que mudou: navbar, carrossel de tratamentos,
-  carrossel de depoimentos, animação de entrada, formulário de WhatsApp e
-  tipografia sem serifa foram mantidos; o hero com vídeo virou hero dividido
-  com foto (o site dela não tem vídeo); a paleta dourada virou
-  azul-acinzentada; o comparador arrastável de antes/depois virou grade de
-  pares reais. FAQ e "Como funciona" não existem no site dela — foram
-  incluídos na v2 como estrutura do modelo (passos genéricos e respostas só
-  com dados verificados).
+  carrossel de depoimentos com setas no desktop e dots.
+- O que veio do modelo NC e o que mudou: navbar, carrossel de depoimentos,
+  animação de entrada e tipografia sem serifa foram mantidos; o hero com
+  vídeo virou hero dividido com foto (o site dela não tem vídeo); a paleta
+  dourada virou azul-acinzentada; o comparador arrastável de antes/depois
+  virou grade de pares reais com rótulos sobrepostos; o carrossel de
+  tratamentos virou grade sem foto na v3; o formulário de WhatsApp foi
+  removido na v3 (CTA redundante). FAQ e "Como funciona" não existem no
+  site dela — foram incluídos na v2 como estrutura do modelo (passos
+  genéricos e respostas só com dados verificados).
 
 ## Ressalvas conhecidas
 
-- **Fotos dos cards de tratamento:** a clínica só tem 5 fotos próprias
-  fora os casos de antes/depois, e são 8 tratamentos — 3 fotos se repetem
-  (consultório nos cards 01 e 06, hero nos cards 03 e 07, cadeira nos cards
-  02 e 08), como o modelo da NC já fazia. O ideal é pedir à clínica uma
-  foto por tratamento.
+- **Fotos repetidas:** a clínica só tem 5 fotos próprias fora os casos
+  de antes/depois. Os cards de tratamento não usam mais fotos (v3), mas
+  `cadeira`, `consultorio` e `retrato` aparecem duas vezes cada (cards de
+  introdução + outra seção) e `bio`/`hero` uma vez cada. É o mesmo padrão
+  de reuso do modelo NC; o ideal continua sendo pedir fotos próprias à
+  clínica se alguma seção precisar de imagem exclusiva.
 - **Depoimento da Aline Veloso** diz "doutora Jéssica Oliveira" — é o
   texto literal da avaliação no Google, mantido sem correção.
 
@@ -186,21 +244,9 @@ fora do site.
 - **Preços** (não existem no site — nenhum "R$" no arquivo; valores só na
   avaliação).
 - **Convênios** (não existem no site — não exibidos).
-- **Fotos por tratamento** (ver ressalva acima).
-
-## Como o formulário funciona
-
-O formulário de agendamento **não envia nada sozinho**. Ao clicar em
-"Enviar pelo WhatsApp", o navegador abre
-`wa.me/5511956021384` com a mensagem pré-preenchida:
-
-> Olá! Vim pelo site e quero agendar uma consulta na Unidade II -
-> Balneário São Francisco. Meu nome é [nome]. Meu telefone é [telefone].
-> [mensagem]
-
-Nome e telefone são obrigatórios (o foco volta ao campo vazio se faltar um
-deles); "Como podemos ajudar?" é opcional. Nada é enviado sem a
-confirmação da pessoa no WhatsApp.
+- **Fotos por tratamento:** os cards não usam mais fotos (v3), então
+  não há pendência aqui — mas fotos exclusivas por seção continuam sendo
+  um pedido válido à clínica (ver ressalva acima).
 
 ## Arquivos
 
