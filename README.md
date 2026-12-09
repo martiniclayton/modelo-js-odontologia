@@ -12,6 +12,57 @@ para a estrutura semântica e as cores do site da Dra. Jéssica Soares
 criado e nenhum push foi feito. O próximo passo, se o Clayton aprovar, é a
 versão em React no mesmo fluxo da NC.
 
+## Versão 7.2 — Refinamento: layout, cards e espaçamentos harmonizados (09/12/2026)
+
+Pedido do Clayton ("refactor"): padronizar o layout, os cards e os
+espaçamentos para o site ficar harmonioso. 5 itens, sem reordenar, remover
+ou criar seções; tipografia continua sem serifa.
+
+1. **Hero no mobile: foto e nome primeiro, colados no NAV** — só no
+   mobile: o padding superior do hero caiu de 152px para 88px (nav fixa
+   de 76px + 12px de respiro), o gap entre foto e texto caiu de 56px
+   para 20px, e os espaçamentos internos do bloco de texto foram
+   apertados (eyebrow 12px, subtítulo 20px, parágrafo 16px, CTAs 24px,
+   redes 24px). A foto já vinha primeiro (order:-1) e continua: nav →
+   foto → nome, com o mínimo de respiro. No desktop não mudou nada
+   (padding 168px, gap 80px).
+2. **Nome da doutora como no site dela, com "Dra."** — o H1 gigante do
+   hero passou a ser "Dra. Jéssica / Soares" (duas linhas, sem serifa,
+   sem itálico, mesmo tamanho/hierarquia). Nada mais mudou por causa
+   disso: a marca do nav continua "Jéssica Soares" e o monograma da
+   foto continua "JS".
+3. **Tags dos serviços como no site da Clínica Aura: marquee
+   automático** — a fileira estática de chips do hero foi substituída
+   por uma faixa de rolagem horizontal automática e suave na base da
+   seção do hero (largura total, borda superior sutil), com os 8
+   tratamentos reais dela em caixa alta com tracking, separados por
+   "•": Implantes · Enxerto Ósseo · Próteses Dentárias · Ortodontia
+   Fixa · Clínico Geral · Alinhadores Invisíveis · Facetas em Resina ·
+   Tratamento de Canal. Implementação: animação CSS lenta (48s, linear,
+   infinita) com o conteúdo duplicado para o loop ser contínuo e sem
+   emenda; pausa no hover; respeita `prefers-reduced-motion`; sem
+   barra de rolagem visível e sem rolagem horizontal da página. O
+   indicador "SCROLL" subiu para 84px da base para não sobrepor a
+   faixa.
+4. **Sub-hero: só vídeo em destaque, título e descrição embaixo** —
+   o sub-hero deixou de ser um "hero com CTA": removidos o botão
+   "Agende sua consulta", o link "Conheça os tratamentos →", o eyebrow
+   "IMPLANTODONTIA" e o gradiente escuro sobre o vídeo. Nova estrutura:
+   o vídeo em cima, em fluxo normal, largura total e alto (60svh no
+   mobile, 76svh no desktop, mínimo 340/520px), e abaixo dele, no
+   fluxo normal, apenas o título "Implantes que devolvem função,
+   estética e confiança ao seu sorriso" e a breve descrição que já
+   existia, centralizados no estilo dos demais títulos de seção
+   (`.section-head.center`, sem eyebrow). O botão de pausar/retomar do
+   vídeo foi mantido (é controle do vídeo, não CTA), agora ancorado ao
+   vídeo. Efeito colateral: o site passa de 23 para 22 links wa.me,
+   todos da JS — o link removido era o CTA do sub-hero.
+5. **Cards principais mais altos** — os 3 cards de introdução passaram
+   de 4:5 para **3:4** (mais altos, mais harmoniosos), mantendo todo o
+   resto: raio 20px, sem sombra, foto 100% full-bleed, gradiente com a
+   mesma forma, título branco, descrição e botão branco em pílula. As
+   3 fotos e os 3 textos literais não mudaram.
+
 ## Versão 7.1 — Correção de 2 defeitos visuais (09/12/2026)
 
 Conferência visual da v7 aprovou o hero e o resto do site, mas encontrou 2 defeitos, corrigidos aqui. Nada mais mudou.
