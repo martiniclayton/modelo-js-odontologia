@@ -1,7 +1,9 @@
 # Modelo — JS Odontologia (Unidade II · Balneário São Francisco)
 
-Modelo de site de clínica odontológica em **um único arquivo HTML autocontido**
-(`index.html`, ~1,5 MB), clone reestruturado do modelo da NC Odontologia
+Modelo de site de clínica odontológica em **HTML autocontido**
+(`index.html`, ~1,5 MB, fotos em base64) + o vídeo do sub-hero
+(`media/implante.mp4`, referenciado por caminho relativo), clone
+reestruturado do modelo da NC Odontologia
 (repo `martiniclayton/lumina-dental-design`, com o PR #5 mergeado), adaptado
 para a estrutura semântica e as cores do site da Dra. Jéssica Soares
 (https://www.jsodontologia.com.br/balneario).
@@ -9,6 +11,41 @@ para a estrutura semântica e as cores do site da Dra. Jéssica Soares
 **Isto é um modelo de validação.** Nada foi publicado, nenhum repositório foi
 criado e nenhum push foi feito. O próximo passo, se o Clayton aprovar, é a
 versão em React no mesmo fluxo da NC.
+
+## Versão 5 — Sub-hero com vídeo de Implantodontia (09/12/2026)
+
+Pedido do Clayton: como a Dra. Jéssica é implantodontista, dar mais foco a
+Implantodontia com uma seção sub-hero com vídeo logo abaixo do hero.
+Mudanças:
+
+1. **Sub-hero com vídeo** — nova seção `id="implantodontia"` imediatamente
+   abaixo do hero, antes da faixa de confiança: full-width, min-height
+   480px (mobile) / 600px (desktop), vídeo `media/implante.mp4` de fundo
+   (autoplay, muted, loop, playsinline, preload auto) com poster em base64
+   (frame de 7,4s, implante já montado, conferido visualmente), overlay
+   escuro em slate da paleta da JS (mais forte à esquerda e no mobile) e
+   conteúdo à esquerda em branco: eyebrow "Implantodontia", H2 "Implantes
+   que devolvem função, estética e confiança ao seu sorriso", descrição
+   breve com as palavras verificadas dela, CTA "Agende sua consulta"
+   (WhatsApp) e link "Conheça os tratamentos →" (#tratamentos). Botão
+   discreto de pausar/retomar no canto inferior direito (como o hero da
+   Clínica Aura) e pausa automática para quem prefere movimento reduzido
+   (`prefers-reduced-motion`). Os links `wa.me` passaram de 22 para **23**
+   (1 CTA novo).
+2. **Vídeo referenciado, não embutido** — `media/implante.mp4` (H.264
+   1280×720, 8s, 2,3 MB, sem reencodar) é referenciado por caminho
+   relativo no `<video>`; o `build.py` não o processa (só os placeholders
+   `__IMG_*__`; novo placeholder `__IMG_POSTER_IMPLANTE__` para o poster).
+   O upload do mp4 para o repositório usa outro caminho (o push de texto
+   não aceita binário). Arquivo final: **1.525.685 bytes**.
+3. **PROCEDÊNCIA — ATENÇÃO:** o vídeo foi enviado pelo Clayton e **NÃO
+   veio do site da clínica**. A origem dele está **a confirmar com a
+   clínica** antes de apresentá-lo como material dela. O site não afirma
+   que o vídeo é da clínica.
+4. **Nada mais mudou.** Verificações: parser HTML sem erros, 0
+   placeholders restantes, `data:video` 0, R$ 0, lilac/purple/gold/
+   dourado 0, "5,0 no Google" 0, 23 links wa.me todos da JS, seção na
+   ordem certa (logo após o hero), vídeo reproduzível (ffprobe ok).
 
 ## Versão 4 — 3 cards de introdução no estilo da Clínica Aura (09/12/2026)
 
@@ -147,28 +184,42 @@ fora do site.
    Francisco — São Paulo/SP") virou texto de apoio; subtítulo literal;
    CTAs "Agende sua consulta" (WhatsApp com mensagem pré-preenchida) e
    "Saiba mais" (âncora); selo "CRO-SP 144552" sobre a foto.
-3. **Faixa de confiança** — faixa fina com 4 itens verificados: CRO-SP
+3. **Sub-hero com vídeo de Implantodontia (v5)** — logo abaixo do hero,
+   antes da faixa de confiança: seção full-width (min-height 480px no
+   mobile / 600px no desktop) com o vídeo `media/implante.mp4` de fundo
+   (autoplay, muted, loop, playsinline, poster em base64 do implante já
+   montado), overlay escuro em slate para legibilidade e, à esquerda em
+   branco: eyebrow "Implantodontia", H2 "Implantes que devolvem função,
+   estética e confiança ao seu sorriso", descrição breve com as palavras
+   verificadas dela, CTA "Agende sua consulta" (WhatsApp) e link
+   "Conheça os tratamentos →" (#tratamentos). Botão discreto de
+   pausar/retomar o vídeo no canto inferior direito (como o hero da
+   Clínica Aura) e pausa automática para quem prefere movimento reduzido
+   (`prefers-reduced-motion`). O vídeo é referenciado por caminho
+   relativo — **não é embutido em base64 no index.html** (é binário; o
+   upload para o repositório usa outro caminho).
+4. **Faixa de confiança** — faixa fina com 4 itens verificados: CRO-SP
    144552, Avaliações 5 estrelas no Google, 6 casos reais de antes e
    depois, 95% de pacientes satisfeitos. Sem nota agregada.
-4. **3 cards de introdução** — Implantodontia, Reabilitação Oral e Prótese
+5. **3 cards de introdução** — Implantodontia, Reabilitação Oral e Prótese
    Dentária, com os textos literais do site dela, no **estilo dos cards de
    tratamento da Clínica Aura (v4)**: foto em 100% do card, gradiente escuro
    embaixo e título + texto + CTA "Agende sua consulta" em branco sobre o
    gradiente. Proporção uniforme **4/5**. As fotos são as enviadas pelo
    Clayton (ver procedência abaixo) — `intro-implantodontia`,
    `intro-reabilitacao-oral` e `intro-protese-dentaria`, respectivamente.
-5. **Especialista** — foto dela ao lado da cadeira, texto literal da seção
+6. **Especialista** — foto dela ao lado da cadeira, texto literal da seção
    "Especialista em Implantodontia e Clínica Geral" e os 4 checks literais
    (Atendimento Humanizado, Tratamentos qualificados, Qualidade de vida,
    Saúde bucal).
-6. **Tratamentos** — os 8 tratamentos dela em **grade fixa (4 colunas no
+7. **Tratamentos** — os 8 tratamentos dela em **grade fixa (4 colunas no
    desktop, 2 no tablet, 1 no mobile), sem foto e sem carrossel** (v3),
    **só com o nome + CTA "Agende sua consulta"** — o site dela não traz
    descrições individuais e nenhuma foi inventada. Cards: Implantes,
    Enxerto Ósseo, Próteses Dentárias, Ortodontia Fixa, Clínico Geral,
    Alinhadores Invisíveis (Invisalign), Facetas em Resina, Tratamento de
    Canal.
-7. **Antes e depois** — os 6 casos reais dela em grade de 3 colunas, cada
+8. **Antes e depois** — os 6 casos reais dela em grade de 3 colunas, cada
    foto já é o par antes/depois lado a lado (como no site dela), todos os
    painéis com o **mesmo aspect-ratio 1/1** e rótulos "Antes"/"Depois" e o
    selo "Caso N" sobrepostos à foto (v3, linguagem do modelo NC). Abaixo, o
@@ -176,35 +227,35 @@ fora do site.
    Os resultados podem variar de pessoa para pessoa." e o CTA "Agendar
    avaliação". Não há comparador arrastável aqui porque cada foto do site
    dela já contém o par antes/depois.
-8. **Como funciona** — seção nova (v2): 3 passos — 01 Avaliação
+9. **Como funciona** — seção nova (v2): 3 passos — 01 Avaliação
    individualizada, 02 Planejamento personalizado, 03 Tratamento e
    acompanhamento — no modelo dos 3 passos da NC, com CTA "Agende sua
    consulta" para o WhatsApp.
-9. **Você merece o melhor atendimento** — texto literal, números "95%
+10. **Você merece o melhor atendimento** — texto literal, números "95%
    Pacientes satisfeitos" e "99% Recomendam os nossos serviços" com a fonte
    "Fonte: Perfil de Empresa do Google", e as duas fotos do consultório e
    do retrato dela.
-10. **Depoimentos** — os 5 depoimentos literais do Google em carrossel
+11. **Depoimentos** — os 5 depoimentos literais do Google em carrossel
     (Alini Oliveira Franco, Beatriz Albuquerque, Aline Veloso, Patrick Costa
     De Oliveira, Flávia Aline Gomes Coimbra), cada um com 5 estrelas e
     "Avaliação no Google".
-11. **Dúvidas frequentes (FAQ)** — seção nova (v2): 6 perguntas em
+12. **Dúvidas frequentes (FAQ)** — seção nova (v2): 6 perguntas em
     acordeão (agendamento, endereço, tratamentos, valores, casos reais e
     unidade de Diadema); respostas só com dados verificados ou
     encaminhamento para a avaliação/WhatsApp.
-12. **Dra. Jéssica Soares** — foto dela no consultório, bio literal em dois
+13. **Dra. Jéssica Soares** — foto dela no consultório, bio literal em dois
     parágrafos, "CRO: 144552/SP" e as especialidades mencionadas no site
     (Protesista, Reabilitação Oral, Odontologia Estética, Harmonização
     Facial, Cirurgia Oral Menor).
-13. **Agendamento** — faixa com um único botão "Agende sua consulta"
+14. **Agendamento** — faixa com um único botão "Agende sua consulta"
     (WhatsApp com a mensagem pré-preenchida), telefone e "Horários: a
     confirmar com a clínica". O formulário foi removido na v3 (CTA
     redundante).
-14. **Localização** — endereço, WhatsApp, Instagram, Facebook, "Horários: a
+15. **Localização** — endereço, WhatsApp, Instagram, Facebook, "Horários: a
     confirmar com a clínica", botões "Como chegar" (link curto do Google
     Maps dela) e "Abrir no Google Maps", e o **mapa do Google embutido
     (iframe real do site dela)**.
-15. **Rodapé** — logo, navegação, contato completo, menção à Unidade I -
+16. **Rodapé** — logo, navegação, contato completo, menção à Unidade I -
     Diadema (Av. Fábio Eduardo Ramos Esquivel, 489 - Sala 04 - Centro,
     Diadema - SP, CEP 09920-575, WhatsApp (11) 93013-1332) e a linha literal
     "Dra. Jéssica Soares - Implantodontista e Clínica Geral - CRO:
@@ -219,7 +270,7 @@ fora do site.
 - **Endereço, WhatsApp, Instagram, Facebook e mapa:** do site dela.
   WhatsApp: (11) 95602-1384 →
   `wa.me/5511956021384?text=Olá!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20consulta%20na%20Unidade%20II%20-%20Balneário%20São%20Francisco`
-  (mensagem pré-preenchida literal dela; todos os 22 links `wa.me` do
+  (mensagem pré-preenchida literal dela; todos os 23 links `wa.me` do
   arquivo usam esse número e essa mensagem).
 - **Números 95% / 99%:** do site dela, com a fonte citada ("Perfil de
   Empresa do Google").
@@ -242,8 +293,18 @@ fora do site.
   site da clínica** — a origem delas (fotos da clínica ou banco de imagem)
   está a confirmar com a clínica antes de apresentá-las como fotos dela.
   O site não afirma que são fotos da clínica.
+- **Vídeo do sub-hero (Implantodontia) — PROCEDÊNCIA A CONFIRMAR:**
+  enviado pelo Clayton em 09/12/2026 (arquivo
+  `97207f497290c7be63e4ed8a5fdde54e89ec531e2491b98640f75150f57a4a8d.mp4`
+  em `workspace/user/media_library/video/97/`), copiado para
+  `media/implante.mp4` sem reencodar (H.264 1280×720, 8s, 2,3 MB) e
+  referenciado por caminho relativo no HTML. **Não veio do site da
+  clínica** — a origem dele está a confirmar com a clínica antes de
+  apresentá-lo como material dela. O site não afirma que o vídeo é da
+  clínica. O poster é um frame do próprio vídeo (7,4s, implante já
+  montado), otimizado em JPEG q82 e embutido em base64.
 - **Nenhuma outra foto ilustrativa foi usada.** Todas as demais fotos são
-  reais, do site dela. Todos os 22 links `wa.me` do arquivo usam o número
+  reais, do site dela. Todos os 23 links `wa.me` do arquivo usam o número
   e a mensagem pré-preenchida dela.
 
 ## Identidade visual (paleta DELA, linguagem do NOSSO modelo)
@@ -307,11 +368,16 @@ fora do site.
 
 ## Arquivos
 
-- `index.html` — o modelo completo (único arquivo; fotos em base64; só o
-  Google Fonts e o iframe do mapa são externos).
+- `index.html` — o modelo completo (fotos e poster em base64; o vídeo do
+  sub-hero é referenciado por caminho relativo `media/implante.mp4` e
+  **não** é embutido no HTML; só o Google Fonts e o iframe do mapa são
+  externos).
 - `template.html` — o HTML com placeholders `__IMG_*__` (edite aqui).
 - `build.py` — injeta as fotos em base64 no template e gera o
   `index.html` (regerar com `python3 build.py` após trocar alguma foto).
 - `assets/` — fotos otimizadas (`.jpg`) + base64 (`.b64`).
+- `media/` — `implante.mp4` (vídeo do sub-hero, enviado pelo Clayton —
+  ver procedência acima; referenciado por caminho relativo, fora do
+  push de arquivos de texto).
 - `assets-raw/` — fotos originais baixadas do site dela (`.webp`).
 - `README.md` — este documento.
