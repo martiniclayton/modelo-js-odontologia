@@ -12,6 +12,20 @@ para a estrutura semântica e as cores do site da Dra. Jéssica Soares
 criado e nenhum push foi feito. O próximo passo, se o Clayton aprovar, é a
 versão em React no mesmo fluxo da NC.
 
+## Versão 6.1 — Contraste do eyebrow do sub-hero (09/12/2026)
+
+Ajuste único, após a conferência visual da v6: no sub-hero com vídeo, o
+eyebrow "IMPLANTODONTIA" perdia contraste em alguns quadros da animação —
+quando a coroa clara do implante passava atrás dele, o texto ficava apagado
+(mais visível no mobile). Causa: a cor era `--blue-light` (`#d9e4e9`, quase
+branca) sem nenhuma sombra, sobre o vídeo claro. Correção: eyebrow agora
+branco puro (`#fff`, mesmo tamanho 0,75rem, mesma posição) com
+`text-shadow: 0 1px 8px rgba(0,0,0,.55), 0 0 2px rgba(0,0,0,.4)` — contraste
+garantido em qualquer quadro, sem mudar o layout, sem escurecer o vídeo e
+sem tocar nos demais textos do sub-hero. Arquivo final: **1.526.554 bytes**.
+(O `index.html` em disco estava desatualizado com os bytes da v5; a
+regeneração desta versão o trouxe para o template v6 + o ajuste.)
+
 ## Versão 6 — Fontes menores, sub-hero com ênfase no vídeo, descrições nos tratamentos e intro cards no visual da Aura (09/12/2026)
 
 Pedido do Clayton: fontes grandes demais, sub-hero com mais ênfase no vídeo,
