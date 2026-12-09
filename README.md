@@ -12,6 +12,63 @@ para a estrutura semântica e as cores do site da Dra. Jéssica Soares
 criado e nenhum push foi feito. O próximo passo, se o Clayton aprovar, é a
 versão em React no mesmo fluxo da NC.
 
+## Versão 7 — Hero na estrutura Mara Vesper (Base44), demais seções adaptadas (09/12/2026)
+
+Pedido do Clayton: transformar o modelo na estrutura do hero do template
+"Mara Vesper" (https://base44.com/templates/websites/view/master-ugc-portfolio-template),
+mantendo as nossas seções. O hero é a prioridade; o resto, adaptado à
+linguagem do template.
+
+**Correção de escopo do Clayton: NADA de tipografia serifada.** O foco é
+só a estrutura. Não foi carregada Playfair Display nem Fraunces, e nenhuma
+fonte serifada foi introduzida: H1 do hero, H2 e marca d'água continuam em
+sem serifa (Inter / Inter Tight), com os tamanhos da v6. Verificado: 0
+ocorrências de Playfair/Fraunces; todas as ocorrências de "serif" no CSS
+são dentro de "sans-serif" (família genérica).
+
+1. **Hero novo, estrutura Mara Vesper** — primeira dobra inteira
+   (`min-height:100svh` no desktop), fundo creme `#F8F6F1`, conteúdo
+   centralizado com muito respiro, não full-bleed. Coluna esquerda (~60%):
+   eyebrow "IMPLANTODONTIA · BALNEÁRIO SÃO FRANCISCO — SP" → H1 gigante
+   em duas linhas "Jéssica / Soares" (Inter Tight 700,
+   `clamp(2.9rem, 6.5vw, 5rem)`, sem itálico) → subtítulo
+   "IMPLANTODONTISTA + CLÍNICA GERAL" (caixa alta, tracking largo) →
+   parágrafo com o slogan literal dela ("Especialista em devolver mais do
+   que dentes: autoestima e qualidade de vida.") → 5 chips com contorno
+   fino (Implantes · Prótese Dentária · Reabilitação Oral · Ortodontia
+   Fixa · Alinhadores Invisíveis) → dois botões em pílula lado a lado
+   (primário preto "Agende sua consulta" → wa.me dela; secundário com
+   contorno "Ver tratamentos" → #tratamentos) → links de texto com seta
+   diagonal "Instagram ↗" e "Facebook ↗". Coluna direita (~40%): a mesma
+   foto real do hero dela, 4:5, raio **32px**, sombra suave, flutuando
+   sobre o creme, com pílula branca "AGENDA ABERTA" no canto inferior
+   esquerdo e monograma branco "JS" no inferior direito. Marca d'água
+   gigante "Sorriso" ao fundo (Inter Tight 700, tom sobre tom,
+   `rgba(28,40,48,.05)`, parcialmente cortada) e indicador "SCROLL" ao
+   centro na base da dobra. No mobile, a foto vem primeiro (order:-1),
+   depois eyebrow, título, subtítulo, parágrafo, chips e botões.
+2. **"AGENDA ABERTA"** é o selo de disponibilidade do template, elemento
+   de design — não uma afirmação de horários da clínica (horários seguem
+   "a confirmar com a clínica").
+3. **Navbar** — marca "Jéssica Soares" à esquerda, os mesmos 6 links ao
+   centro, botão preto em pílula "Agendar consulta" à direita (wa.me
+   dela); fundo creme translúcido; breakpoint de 1280px mantido (nav
+   corrigida na v3).
+4. **Faixa de confiança logo abaixo do hero**, como a faixa de prova
+   social do template: rótulo pequeno em caixa alta + valor, mesmos 4
+   itens verificados (CRO-SP 144552 · Avaliações 5 estrelas no Google ·
+   6 casos reais de antes e depois · 95% de pacientes satisfeitos).
+5. **Demais seções adaptadas sem reestruturar** — mesma ordem, mesmos
+   conteúdos, textos literais, fotos reais, 8 descrições de tratamento e
+   os 3 intro cards estilo Aura intactos (não mexidos). Fundos alternando
+   branco e creme #F8F6F1: hero creme, faixa creme, intro branco,
+   Especialista branco, Tratamentos creme, Antes e depois branco, Como
+   funciona creme, Você merece branco, Depoimentos creme, FAQ branco, Bio
+   creme, Agendamento branco, Localização creme. Azul-acinzentado pálido
+   mantido como acento sutil (bordas, números, estrelas). Botões
+   primários em pílula (`.btn` com `border-radius:999px`). Sub-hero com
+   vídeo inalterado. Arquivo final: **1.528.254 bytes**.
+
 ## Versão 6.1 — Contraste do eyebrow do sub-hero (09/12/2026)
 
 Ajuste único, após a conferência visual da v6: no sub-hero com vídeo, o
