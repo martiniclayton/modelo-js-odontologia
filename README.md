@@ -1,7 +1,7 @@
 # Modelo — JS Odontologia (Unidade II · Balneário São Francisco)
 
 Modelo de site de clínica odontológica em **um único arquivo HTML autocontido**
-(`index.html`, ~1,6 MB), clone reestruturado do modelo da NC Odontologia
+(`index.html`, ~1,5 MB), clone reestruturado do modelo da NC Odontologia
 (repo `martiniclayton/lumina-dental-design`, com o PR #5 mergeado), adaptado
 para a estrutura semântica e as cores do site da Dra. Jéssica Soares
 (https://www.jsodontologia.com.br/balneario).
@@ -9,6 +9,46 @@ para a estrutura semântica e as cores do site da Dra. Jéssica Soares
 **Isto é um modelo de validação.** Nada foi publicado, nenhum repositório foi
 criado e nenhum push foi feito. O próximo passo, se o Clayton aprovar, é a
 versão em React no mesmo fluxo da NC.
+
+## Versão 4 — 3 cards de introdução no estilo da Clínica Aura (09/12/2026)
+
+Pedido do Clayton: os 3 cards de introdução ficarem iguais aos cards de
+tratamento da Clínica Aura (foto em 100% do card, gradiente escuro embaixo,
+textos em branco). Mudanças:
+
+1. **Estilo Aura nos 3 cards:** foto full-bleed ocupando 100% do card
+   (`position:absolute; inset:0; object-fit:cover`), gradiente escuro na
+   parte inferior em slate da paleta da JS (`rgba(28,40,48,.94)` → transparente,
+   sem preto puro chapado) e, sobre o gradiente, em branco: título, texto
+   literal (inalterado) e CTA discreto **"Agende sua consulta →"** para o
+   wa.me da JS. Proporção uniforme **4/5** nos 3 cards (desktop e mobile),
+   grade de 3 colunas no desktop e 1 coluna no mobile (inalterada). O
+   recorte 4/5 central foi conferido numa prévia das 3 fotos: rosto e
+   procedimento/mão com a prótese continuam visíveis acima da zona de
+   texto. Os links `wa.me` passaram de 19 para **22** (3 CTAs novos).
+2. **Imagens novas, enviadas pelo Clayton** (09/12/2026) — substituem
+   `cadeira`/`consultorio`/`retrato` nos cards de introdução (essas 3 fotos
+   reais continuam em outras seções). Mapeamento — Implantodontia →
+   `intro-implantodontia` (close de procedimento com isolamento absoluto,
+   original vertical 2730×4095); Reabilitação Oral →
+   `intro-reabilitacao-oral` (paciente sorrindo em atendimento, original
+   vertical 2730×4095); Prótese Dentária → `intro-protese-dentaria` (mãos
+   com luva segurando modelo de prótese superior, original horizontal
+   4096×2731). Otimizadas com PIL (JPEG qualidade 82, largura máx. 1200px
+   — dentro do teto de 1600px do projeto; os cards exibem ~430px de largura)
+   e embutidas em base64 via `build.py` (3 novos placeholders
+   `__IMG_INTRO_*__`). Arquivo final: **1.486.997 bytes**.
+3. **PROCEDÊNCIA — ATENÇÃO:** as 3 imagens novas foram enviadas pelo
+   Clayton e **NÃO vieram do site da clínica**. A origem delas (se são
+   fotos da clínica ou de banco de imagem) está **a confirmar com a
+   clínica** antes de apresentá-las como fotos dela. O site não afirma em
+   nenhum lugar que são fotos da clínica; os textos alternativos descrevem
+   só o que aparece em cada foto.
+4. **Nada mais mudou.** Diff do template contra a v3 mostra só o CSS dos
+   cards de introdução e as 3 linhas de CTA novas. Verificações: parser
+   HTML sem erros, 0 placeholders restantes, R$ 0, lilac/purple/gold/
+   dourado 0, "5,0 no Google" 0, 22 links wa.me todos da JS, textos
+   literais dos 3 cards intactos.
 
 ## Versão 3 — correções pós-revisão do Clayton (09/12/2026)
 
@@ -111,8 +151,12 @@ fora do site.
    144552, Avaliações 5 estrelas no Google, 6 casos reais de antes e
    depois, 95% de pacientes satisfeitos. Sem nota agregada.
 4. **3 cards de introdução** — Implantodontia, Reabilitação Oral e Prótese
-   Dentária, com os textos literais do site dela e uma foto real no topo de
-   cada card (4/3): cadeira, consultório e retrato, respectivamente.
+   Dentária, com os textos literais do site dela, no **estilo dos cards de
+   tratamento da Clínica Aura (v4)**: foto em 100% do card, gradiente escuro
+   embaixo e título + texto + CTA "Agende sua consulta" em branco sobre o
+   gradiente. Proporção uniforme **4/5**. As fotos são as enviadas pelo
+   Clayton (ver procedência abaixo) — `intro-implantodontia`,
+   `intro-reabilitacao-oral` e `intro-protese-dentaria`, respectivamente.
 5. **Especialista** — foto dela ao lado da cadeira, texto literal da seção
    "Especialista em Implantodontia e Clínica Geral" e os 4 checks literais
    (Atendimento Humanizado, Tratamentos qualificados, Qualidade de vida,
@@ -175,25 +219,32 @@ fora do site.
 - **Endereço, WhatsApp, Instagram, Facebook e mapa:** do site dela.
   WhatsApp: (11) 95602-1384 →
   `wa.me/5511956021384?text=Olá!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20consulta%20na%20Unidade%20II%20-%20Balneário%20São%20Francisco`
-  (mensagem pré-preenchida literal dela; todos os 19 links `wa.me` do
+  (mensagem pré-preenchida literal dela; todos os 22 links `wa.me` do
   arquivo usam esse número e essa mensagem).
 - **Números 95% / 99%:** do site dela, com a fonte citada ("Perfil de
   Empresa do Google").
-- **Fotos reais** (baixadas do site dela em 09/12/2026, otimizadas e
+- **Fotos reais do site dela** (baixadas em 09/12/2026, otimizadas e
   embutidas em base64 — JPEG qualidade 82, máx. 1600px):
   - `hero` — Dra. Jéssica em pé no consultório (hero).
-  - `cadeira` — Dra. Jéssica sentada ao lado da cadeira (Especialista e
-    card de introdução Implantodontia).
-  - `consultorio` — consultório (Você merece e card de introdução
-    Reabilitação Oral).
-  - `retrato` — retrato da Dra. Jéssica (Você merece e card de introdução
-    Prótese Dentária).
+  - `cadeira` — Dra. Jéssica sentada ao lado da cadeira (Especialista).
+  - `consultorio` — consultório (Você merece).
+  - `retrato` — retrato da Dra. Jéssica (Você merece).
   - `bio` — Dra. Jéssica no consultório (bio).
   - `caso1`–`caso6` — os 6 casos reais de antes/depois (grade de
     resultados). A foto do caso 1 traz a marca "1/2" do post original no
     Instagram; foi mantida sem alteração por ser a foto real do caso.
-- **Nenhuma foto ilustrativa foi usada.** Todas as fotos são reais, do
-  site dela.
+- **Fotos dos 3 cards de introdução — PROCEDÊNCIA A CONFIRMAR:** enviadas
+  pelo Clayton em 09/12/2026 (arquivos `Implantodontia.jpg`,
+  `Reabilita__o_Oral.jpg`, `Pr_tese_Dent_ria.jpg` em
+  `workspace/user/media_library/image/`), otimizadas (JPEG qualidade 82,
+  largura máx. 1200px) e embutidas em base64 como `intro-implantodontia`,
+  `intro-reabilitacao-oral` e `intro-protese-dentaria`. **Não vieram do
+  site da clínica** — a origem delas (fotos da clínica ou banco de imagem)
+  está a confirmar com a clínica antes de apresentá-las como fotos dela.
+  O site não afirma que são fotos da clínica.
+- **Nenhuma outra foto ilustrativa foi usada.** Todas as demais fotos são
+  reais, do site dela. Todos os 22 links `wa.me` do arquivo usam o número
+  e a mensagem pré-preenchida dela.
 
 ## Identidade visual (paleta DELA, linguagem do NOSSO modelo)
 
@@ -219,18 +270,24 @@ fora do site.
   dourada virou azul-acinzentada; o comparador arrastável de antes/depois
   virou grade de pares reais com rótulos sobrepostos; o carrossel de
   tratamentos virou grade sem foto na v3; o formulário de WhatsApp foi
-  removido na v3 (CTA redundante). FAQ e "Como funciona" não existem no
+  removido na v3 (CTA redundante); os 3 cards de introdução ganharam o
+  estilo full-bleed da Clínica Aura na v4 (foto 100% + gradiente + texto
+  branco), com imagens enviadas pelo Clayton. FAQ e "Como funciona" não existem no
   site dela — foram incluídos na v2 como estrutura do modelo (passos
   genéricos e respostas só com dados verificados).
 
 ## Ressalvas conhecidas
 
 - **Fotos repetidas:** a clínica só tem 5 fotos próprias fora os casos
-  de antes/depois. Os cards de tratamento não usam mais fotos (v3), mas
-  `cadeira`, `consultorio` e `retrato` aparecem duas vezes cada (cards de
-  introdução + outra seção) e `bio`/`hero` uma vez cada. É o mesmo padrão
-  de reuso do modelo NC; o ideal continua sendo pedir fotos próprias à
-  clínica se alguma seção precisar de imagem exclusiva.
+  de antes/depois. Desde a v4 os cards de introdução usam as imagens
+  enviadas pelo Clayton, então `cadeira`, `consultorio` e `retrato`
+  aparecem uma vez cada (Especialista e Você merece) e `bio`/`hero` uma
+  vez cada. O ideal continua sendo pedir fotos próprias à clínica se
+  alguma seção precisar de imagem exclusiva.
+- **Procedência das imagens dos cards de introdução (v4):** enviadas pelo
+  Clayton, **não vieram do site da clínica** — confirmar com a clínica se
+  são fotos dela ou de banco de imagem antes de apresentá-las como fotos
+  da clínica.
 - **Depoimento da Aline Veloso** diz "doutora Jéssica Oliveira" — é o
   texto literal da avaliação no Google, mantido sem correção.
 
