@@ -12,6 +12,52 @@ para a estrutura semântica e as cores do site da Dra. Jéssica Soares
 criado e nenhum push foi feito. O próximo passo, se o Clayton aprovar, é a
 versão em React no mesmo fluxo da NC.
 
+## Versão 7.3 — Modelo da Kamila nos 3 cards principais (09/12/2026)
+
+Pedido do Clayton: replicar o modelo do post do Instagram do Stúdio
+Kamila Coelho (https://www.instagram.com/p/DfGMfpNgyZ-/ — capa "Conheça
+meus serviços", verificada no navegador em 09/12/2026) nos 3 cards
+principais (Implantodontia, Reabilitação Oral, Prótese Dentária).
+Correção de escopo durante o trabalho: a primeira ideia era criar uma
+nova seção "Conheça nossos tratamentos" antes de Tratamentos — a seção
+chegou a ser criada localmente, mas o Clayton corrigiu: sem seção nova,
+o estilo da Kamila vai para os 3 cards. A seção foi removida por
+completo (0 ocorrências de "edcard" no template) e a ordem das seções
+voltou a ser a da v7.2.
+
+**O que mudou nos 3 cards** — estrutura mantida (3:4, raio 20px, sem
+sombra, gap 20px, mesmas 3 fotos, mesmos textos literais, mesmo botão
+branco em pílula "Agende sua consulta →") com a composição do card da
+Kamila:
+1. **Título no topo, gigante, em caixa baixa** — saiu de baixo e foi
+   para o terço superior esquerdo, em sem serifa extrabold, caixa
+   baixa, entrelinhas apertadas, empilhado em 2 linhas onde o nome tem
+   duas palavras — "reabilitação / oral" e "prótese / dentária", com a
+   última palavra maior (1.35em, como "serviços" na referência);
+   "implantodontia" (uma palavra só) numa linha só. O tamanho escala
+   com a largura do card (`container-type: inline-size` + `8.5cqw`,
+   entre 1.35rem e 2.375rem) para "implantodontia" caber numa linha em
+   qualquer largura, inclusive nos cards estreitos de ~271px.
+2. **Subtítulo pequeno abaixo do título** — sem serifa pequena, caixa
+   alta, tracking largo, branco, com fragmentos LITERAIS das descrições
+   verificadas do site dela: Implantodontia — "FUNÇÃO, ESTÉTICA E
+   CONFIANÇA"; Reabilitação Oral — "ESTÉTICA E FUNCIONALIDADE"; Prótese
+   Dentária — "NATURALIDADE, HARMONIA E CONFORTO".
+3. **Monograma "JS" no canto superior direito** — pequeno, branco,
+   discreto, com o mesmo fundo escuro em pílula do monograma do hero
+   (para legibilidade sobre a foto), equivalente ao monograma "KC" do
+   post da Kamila.
+4. **Embaixo continua igual** — a descrição literal de cada card
+   (~15px, branca 88%) e o botão branco em pílula. Só o gradiente
+   mudou: além do terço final (descrição/botão), escurece também o topo
+   do card (para o título e o subtítulo), mantendo a foto nítida no
+   meio. Sem selo, preço ou elemento extra.
+
+**Cores** — texto branco sobre a foto; nenhuma cor nova. O rosa-choque
+(~#E0216B) e o rose gold do logo da Kamila NÃO foram usados — são da
+identidade dela, não da JS. Tipografia continua sem serifa em todo o
+site.
+
 ## Versão 7.2 — Refinamento: layout, cards e espaçamentos harmonizados (09/12/2026)
 
 Pedido do Clayton ("refactor"): padronizar o layout, os cards e os
